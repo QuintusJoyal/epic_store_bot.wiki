@@ -1,5 +1,5 @@
-# epic_games_store_bot [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com) 
-Epic game's weekly free games purchasing bot
+# epic_store_bot [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com) 
+Epic game's weekly free games purchasing bot without spending a single penny.
 
 `I'll make a video tutorial later.`
 ------------------------------------
@@ -63,6 +63,21 @@ Run it on heroku (Recommend) or somewhere
 ***
 
 ```
+	"cronjob": {
+			"yourappname": "",
+			"email": "",
+			"password": ""
+		},
+```
+  Make an account at [Cron-Job.org](https://cron-job.org/en/signup/)
+  Yourappname  |  your app name that you created at heroku
+  -------------|-------------------------------------------
+  email  |  cron-job.org email
+  password  | cron-job.org password 
+  
+***
+
+```
 	"web": {
 			"username": "root",
 			"password": "toor"
@@ -75,6 +90,10 @@ Run it on heroku (Recommend) or somewhere
 ***
 
 # Heroku
+ ### [Create an account](https://signup.heroku.com/dc)
+ 
+ ### [Setup Heroku](https://devcenter.heroku.com/articles/getting-started-with-python#set-up) **You need Git installed**
+ 
  ### Create an app
   Continue after ```$ heroku login```
 ```
@@ -107,9 +126,12 @@ Get to the link and use install button
   ```
  ### Web
   Go to https://yourappname.herokuapp.com
+  
   Here you can view purchased items & configure the schedule
+  
   Login using the credentials that you gave under [Configuration](#Configuration)
-  To apply the change to your app you've to reboot it.
+  
+  To apply the changes to your app you've to reboot it.
   ```
      $ heroku ps:scale clock=0 -a yourappname   # off
      $ heroku ps:scale clock=1 -a yourappname   # on
